@@ -215,10 +215,10 @@ footer{background:var(--slate-deep);color:rgba(255,255,255,.7);padding:64px 0 34
 /* Pop-up campanha */
 .promo{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(15,20,24,.78);backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
 .promo.show{opacity:1;visibility:visible}
-.promo-box{position:relative;width:min(440px,100%);max-height:calc(100svh - 40px);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#0B0B0B;box-shadow:0 40px 90px -20px rgba(0,0,0,.8),0 0 0 1px rgba(207,158,0,.35);transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.promo-box{position:relative;width:min(440px,100%);max-height:calc(100svh - 40px);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#C80000;box-shadow:0 40px 90px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.18);transform:translateY(24px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 .promo.show .promo-box{transform:none}
 .promo-box a.pimg{display:block;min-height:0;flex:1 1 auto}
-.promo-box img{width:100%;height:100%;max-height:calc(100svh - 40px);object-fit:contain;background:#0B0B0B}
+.promo-box img{width:100%;height:100%;max-height:calc(100svh - 40px);object-fit:contain;background:#C80000}
 .promo-cta{padding:16px;display:grid;gap:8px;background:#0B0B0B}
 .promo-cta .btn{justify-content:center;width:100%}
 .promo-cta button.skip{background:none;border:0;color:rgba(255,255,255,.6);font:inherit;font-size:.85rem;cursor:pointer;padding:4px}
@@ -467,11 +467,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 
-<!-- POP-UP CAMPANHA: Black dos Sonhos -->
-<div class="promo" id="promo" role="dialog" aria-modal="true" aria-label="Campanha Black dos Sonhos" aria-hidden="true">
+<!-- POP-UP CAMPANHA: Natal Sleep -->
+<div class="promo" id="promo" role="dialog" aria-modal="true" aria-label="Campanha Natal Sleep" aria-hidden="true">
   <div class="promo-box">
     <button class="promo-x" type="button" aria-label="Fechar">&times;</button>
-    <a class="pimg" href="https://wa.me/5521972668316?text=Ol%C3%A1%21%20Vi%20a%20campanha%20Black%20dos%20Sonhos%20no%20site%20e%20quero%20saber%20como%20concorrer%20%C3%A0s%20viagens." target="_blank" rel="noopener"><img src="img/black-dos-sonhos.jpg" alt="Black dos Sonhos Sleep House: concorra a 10 viagens internacionais" width="941" height="1260"></a>
+    <a class="pimg" href="https://wa.me/5521972668316?text=Ol%C3%A1%21%20Vi%20a%20campanha%20Natal%20Sleep%20no%20site%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener"><img src="img/natal-sleep.jpg" alt="Natal Sleep: tenha noites felizes o ano todo!" width="1080" height="1350"></a>
   </div>
 </div>
 
@@ -494,7 +494,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 // Pop-up da campanha: aparece 1x por visita, depois de 1,5s
 (function(){
   const p=document.getElementById('promo'); if(!p) return;
-  const KEY='promo-black-dos-sonhos';
+  const KEY='promo-natal-sleep';
   let seen=false; try{seen=sessionStorage.getItem(KEY)==='1'}catch(e){}
   if(seen) return;
   const close=()=>{p.classList.remove('show');p.setAttribute('aria-hidden','true');document.body.style.overflow='';try{sessionStorage.setItem(KEY,'1')}catch(e){}};
