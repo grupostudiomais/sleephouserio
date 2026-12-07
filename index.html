@@ -18,7 +18,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%27130.6%20519%2038.4%2038.4%27%3E%3Crect%20x%3D%27130.6%27%20y%3D%27519%27%20width%3D%2738.4%27%20height%3D%2738.4%27%20rx%3D%278%27%20fill%3D%27%23445762%27/%3E%3Cpath%20fill%3D%27%23CF9E00%27%20d%3D%27M%20160.816406%20548.910156%20C%20153.972656%20552.246094%20145.777344%20549.367188%20142.394531%20542.464844%20C%20139.085938%20535.640625%20141.941406%20527.296875%20148.710938%20523.957031%20C%20150.4375%20523.125%20152.316406%20522.746094%20154.125%20522.59375%20C%20150.964844%20521.988281%20147.582031%20522.289062%20144.425781%20523.582031%20C%20136.453125%20527.144531%20132.921875%20536.625%20136.453125%20544.664062%20C%20139.988281%20552.703125%20149.3125%20556.269531%20157.28125%20552.703125%20C%20160.4375%20551.335938%20162.921875%20548.988281%20164.5%20546.179688%20C%20163.445312%20547.242188%20162.242188%20548.152344%20160.816406%20548.910156%20Z%20M%20160.816406%20548.910156%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --slate:#445762;      /* fundo institucional */
@@ -98,6 +98,27 @@ section{padding:110px 0}
 .head{max-width:680px;margin-bottom:56px}
 .head h2{font-size:clamp(2rem,3.6vw,3rem);margin:14px 0 16px;color:var(--slate)}
 .head p{color:#56636B;font-size:1.05rem}
+
+
+/* Ofertas */
+.offers{background:#B00000 url("img/ofertas-bg.jpg") center/cover no-repeat;padding:72px 0;color:#fff}
+.offers-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;max-width:1040px}
+.offer{display:flex;align-items:center;gap:30px;border-radius:24px;padding:8px;transition:background .25s}
+.offer:hover{background:rgba(255,255,255,.06)}
+.offer:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.offer-ph{flex:none;width:220px;aspect-ratio:1;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 22px 44px -18px rgba(60,0,0,.75);border:1px solid rgba(255,255,255,.7)}
+.offer-ph img{width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .5s ease}
+.offer:hover .offer-ph img{transform:scale(1.04)}
+.offer-txt{display:flex;flex-direction:column;line-height:1.25}
+.offer-name{font-weight:700;font-size:1.22rem}
+.offer-size{font-size:.74rem;font-weight:500;margin-top:2px;opacity:.95}
+.offer-from{font-size:1rem;font-weight:400;margin-top:18px}
+.offer-price{font-weight:800;font-size:clamp(2.4rem,4vw,3.1rem);line-height:1;letter-spacing:-.02em;display:flex;align-items:flex-start;margin:6px 0 12px}
+.offer-price small{font-size:.38em;font-weight:700;margin:.42em .18em 0 0;letter-spacing:0}
+.offer-price sup{font-size:.4em;font-weight:700;margin-top:.12em;letter-spacing:0}
+.offer-terms{font-size:.92rem;font-weight:400}
+@media(max-width:900px){.offers{padding:52px 0}.offers-grid{grid-template-columns:1fr;gap:28px;max-width:520px}}
+@media(max-width:480px){.offer{gap:18px}.offer-ph{width:132px;border-radius:14px}.offer-name{font-size:1.05rem}.offer-from{margin-top:10px;font-size:.9rem}.offer-price{font-size:2.1rem}.offer-terms{font-size:.8rem}}
 
 /* Marcas */
 .brands{background:var(--paper)}
@@ -288,6 +309,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span>Stearns &amp; Foster</span><span>Tempur</span><span>Pikolin</span><span>Garantia oficial</span><span>Shopping Via Parque</span>
   </div>
 </div>
+
+
+<!-- OFERTAS -->
+<section class="offers" id="ofertas" aria-label="Ofertas">
+  <div class="wrap offers-grid">
+      <a class="offer" href="https://wa.me/5521972668316?text=Ol%C3%A1%21%20Vi%20no%20site%20a%20oferta%20do%20Ba%C3%BA%20Madeira%20Casal%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener" aria-label="Baú Madeira Casal, a partir de R$ 1.399,00. Falar no WhatsApp">
+        <span class="offer-ph"><img src="img/oferta-bau-madeira-casal.jpg" alt="Baú de madeira casal com tampa aberta" width="640" height="640" loading="lazy"></span>
+        <span class="offer-txt">
+          <span class="offer-name">Baú Madeira Casal</span>
+          <span class="offer-size">(1,38x1,88m)</span>
+          <span class="offer-from">a partir de</span>
+          <span class="offer-price"><small>R$</small>1.399<sup>,00</sup></span>
+          <span class="offer-terms">à vista ou em até 12x sem juros</span>
+        </span>
+      </a>
+      <a class="offer" href="https://wa.me/5521972668316?text=Ol%C3%A1%21%20Vi%20no%20site%20a%20oferta%20do%20Colch%C3%A3o%20Molas%20Casal%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener" aria-label="Colchão Molas Casal, a partir de R$ 1.799,00. Falar no WhatsApp">
+        <span class="offer-ph"><img src="img/oferta-colchao-molas-casal.jpg" alt="Colchão de molas casal com base cinza" width="640" height="640" loading="lazy"></span>
+        <span class="offer-txt">
+          <span class="offer-name">Colchão Molas Casal</span>
+          <span class="offer-size">(1,38x1,88m)</span>
+          <span class="offer-from">a partir de</span>
+          <span class="offer-price"><small>R$</small>1.799<sup>,00</sup></span>
+          <span class="offer-terms">à vista ou em até 12x sem juros</span>
+        </span>
+      </a>
+  </div>
+</section>
 
 <!-- MARCAS -->
 <section class="brands" id="marcas">
